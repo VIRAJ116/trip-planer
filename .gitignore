@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+backend/dist/
+frontend/dist/
+
+# Env — NEVER commit real keys
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+*.tsbuildinfo
+
+# Personal interview-prep / study notes — not part of the submission
+docs/INTERVIEW_PREP.md
+docs/AZURE_SERVICES_EXPLAINED.md
